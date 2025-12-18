@@ -1,0 +1,5 @@
+2025-11-17 01:57:15,359 - INFO - Ingesting begin_inventory.csv in db
+2025-11-17 01:57:17,383 - INFO - Ingesting end_inventory.csv in db
+2025-11-17 01:57:22,929 - INFO - Ingesting purchases.csv in db
+2025-11-17 01:58:04,696 - INFO - Ingesting purchase_prices.csv in db
+2025-11-17 01:58:26,424 - INFO - Ingesting sales.csv in db

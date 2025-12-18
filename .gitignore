@@ -1,0 +1,11 @@
+# Ignore all data
+Data/
+*.csv
+*.xlsx
+*.xls
+*.db
+
+# OS junk
+__MACOSX/
+.DS_Store
+
